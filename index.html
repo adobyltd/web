@@ -246,6 +246,12 @@ footer{margin-top:var(--sec)}footer .wrap{padding-block:0 40px}.mark{margin-bloc
 .top nav a.cur:not(.btn)::after{color:var(--steel)}
 .top nav a.cur:not(.btn){color:var(--steel)}
 .top .btn{display:block;margin:16px 0 0;padding:.8rem;text-align:center}}
+
+/* hero background always reaches the very top, whatever height the bar is */
+:root{--navh:4.5rem}
+@media(max-width:640px){:root{--navh:4rem}}
+.top nav{height:var(--navh)}
+.aurora,.ribbon{top:calc(-1 * var(--navh) - 2px)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <div class="top"><div class="wrap"><nav aria-label="Main"><a href="#top" class="logo">adoby<small>BORN TO BUILD</small></a>
